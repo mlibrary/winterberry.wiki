@@ -1,0 +1,16 @@
+This monograph processing step can be completed by using the following project script:
+```
+script/process_monograph [-e] [-p <publisher_directory>] <action> <monograph_noid> [<monograph_noid>..]
+
+action               Specified resource action, either embed_resources|link_resources
+-e                   Execute the specific resource action. Otherwise, actions are identified and displayed, but not executed.
+publisher_directory  Directory that contains a specific publisher monographs.
+monograph_noid       Monograph NOID
+```
+
+The script will perform the following:
+* Download the manifest for the specified monograph NOID.
+* Use the monograph manifest to locate the monograph directory (**MONOGRAPH_DIR**=**FULCRUM_DRIVE**/\<publiser\>/\<ebook_isbn\>\_\<author_last_name\>) found in the publisher directory which is specified either by the `-p <publisher_directory>` option, or in the current working directory.
+* Locate the monograph EPUB file (**EPUB_FILE**=**MONOGRAPH_DIR**/\<ebook_isbn\>\_\<author\>.epub).
+* Assign an action for each resource, either embed a resource viewer or insert a link to the Fulcrum resource page. This is determined by the command line argument `<action>`, either embed_resources or link_resources.
+* Scan **EPUB_FILE** and for each resource reference encountered, report the action assigned. If the `-e` option has been specified, then execute the action and save the file in the **MONOGRAPH_DIR/resource_processing/epub directory. 
