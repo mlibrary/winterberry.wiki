@@ -4,14 +4,13 @@ Monograph processing steps include the following:
 * Process EPUB Resource References.
 * Update Monograph EPUB.
 
-The steps above refer to project scripts that require the location of monograph files that exist on the [University of Michigan Library](https://www.fulcrum.org) Fulcrum publishing platform. Currently, these files can be found on the library shared drive:
+The steps above invoke project scripts that require the directory path for the specific publisher monographs that exist on the [University of Michigan Library](https://www.fulcrum.org) Fulcrum publishing platform. Currently, the publisher monograph directories reside on the shared drive:
 
 **FULCRUM_DRIVE**=//Sharedgroups/Information Management/Fulcrum
 
-Below is a list of relative directories that contain monograph for specific publisher sites:
+Below is a list of relative directories that contain monograph files for specific publisher sites:
 * [University of Michigan Press](https://www.fulcrum.org/michigan) - **${FULCRUM_DRIVE}/UMP**
 
-The location of specific publisher monograph files can be specified to the project scripts either:
-* with the environment variable **WINTERBERRY_FULCRUM_UMP_DIR**, or
-* specified using the `-s` command line option, or
-* the current working directory.
+The publisher site directory can be specified to the project scripts by either:
+* using the `-s` command line option, or
+* setting the current working directory to be the publisher site directory. 
