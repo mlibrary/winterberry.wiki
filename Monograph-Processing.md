@@ -12,5 +12,5 @@ Below is a list of relative directories that contain monograph files for specifi
 * [University of Michigan Press](https://www.fulcrum.org/michigan) - **${FULCRUM_DRIVE}/UMP**
 
 The publisher site directory can be specified to the project scripts by either:
-* using the `-s` command line option, or
+* using the `-p` command line option, or
 * setting the current working directory to be the publisher site directory. 
