@@ -1,7 +1,7 @@
 Monograph processing steps include the following:
-* [Merge EPUB Resource Caption and Alternative Text with Resource Metadata](https://github.com/mlibrary/winterberry/wiki/Merge-EPUB-Resource-Caption-and-Alternative-Text-with-Resource-Metadata).
-* [Import Resources and Associated Metadata to Monograph](https://github.com/mlibrary/winterberry/wiki/Import-Resources-and-Associated-Metadata-to-Monograph).
-* [Process EPUB Resource References](https://github.com/mlibrary/winterberry/wiki/Process-EPUB-Resource-References).
+1. [Merge EPUB Resource Caption and Alternative Text with Resource Metadata](https://github.com/mlibrary/winterberry/wiki/Merge-EPUB-Resource-Caption-and-Alternative-Text-with-Resource-Metadata).
+2. [Import Resources and Associated Metadata to Monograph](https://github.com/mlibrary/winterberry/wiki/Import-Resources-and-Associated-Metadata-to-Monograph).
+3. [Process EPUB Resource References](https://github.com/mlibrary/winterberry/wiki/Process-EPUB-Resource-References).
 
 The steps above invoke project scripts that require the directory path for the specific publisher monographs that exist on the [University of Michigan Library](https://www.fulcrum.org) Fulcrum publishing platform. Currently, the publisher monograph directories reside on the shared drive:
 
