@@ -12,4 +12,8 @@ The script will perform the following:
 * Locate the monograph EPUB (**EPUB_FILE**=**MONOGRAPH_DIR**/\<ebook_isbn\>\_\<author\>.epub).
 * Scan **EPUB_FILE** and determine a mapping from each resource reference to a resource file. This information is save in the CSV file **RESOURCE_MAP**=**MONOGRAPH_DIR**/resource_processing/resource_map.csv.
 * Scan **EPUB_FILE** and extract the resource caption and alternative text. This information is saved in the CSV file **MONOGRAPH_DIR**/resource_processing/captions.csv.
-* Load the **METADATA_CSV** and for each resource, merge the caption and alternative text. Save the modified resource metadata in the file **MONOGRAPH_DIR**/resource_processing/\<ebook_isbn\>\_\<author\>.csv.
+* Load the **METADATA_CSV** and for each resource, merge the caption and alternative text. Save the modified resource metadata in the file **NEW_METADATA_CSV**=**MONOGRAPH_DIR**/resource_processing/\<ebook_isbn\>\_\<author\>.csv.
+
+After successful completion of the script, perform the following manual steps:
+* Copy **METADATA_CSV** to the **MONOGRAPH_DIR**/Archive directory.
+* Replace **METADATA_CSV** with **NEW_METADATA_CSV** within the **MONOGRAPH_DIR**/resources directory.
