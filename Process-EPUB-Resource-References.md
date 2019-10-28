@@ -15,3 +15,7 @@ The script will perform the following:
 * Assign an action for each resource, either embed a resource viewer or insert a link to the Fulcrum resource page. This is determined by the command line argument `<action>`, either embed_resources or link_resources.
 * Scan **EPUB_FILE** and for each resource reference encountered, report the action assigned. If the `-e` option has been specified, then execute the action and save the file in the **MONOGRAPH_DIR**/resource_processing/epub directory. 
 * Create a new EPUB file (**NEW_EPUB_FILE**=**MONOGRAPH_DIR**/resource_processing/\<ebook_isbn\>\_\<author\>.epub) that is a copy of the original except for replacing any modified files with the ones found in the **MONOGRAPH_DIR**/resource_processing/epub directory.
+
+After successful completion of the script execution, perform the following manual steps:
+* The original **EPUB_FILE** file can be copied to the **MONOGRAPH_DIR**/Archive directory.
+* The new **NEW_EPUB_FILE** file can be moved into the **MONOGRAPH_DIR**. Overnight, this file will be uploaded to Fulcrum, replacing the existing monograph EPUB representative.
