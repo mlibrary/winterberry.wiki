@@ -15,9 +15,9 @@ location:</p>
 <p>Below is the list of possible parameters:</p>
 <pre>
 <code><b>usage: optimize [options] pdf_file [pdf_file...]
- -c,--cover_format       Cover format [bmp|jpeg|jpeg2000|png]. If not specified, then no cover is extracted.
- -f,--image_format       Image format [bmp|jpeg|jpeg2000|png]. The default is jpeg.
- -p,--cover_page         Cover page [0-9]+. The --cover_format option must also be specified. Default is 0.
+ -c,--cover_format       Extract cover in the format [bmp|jpeg|jpeg2000|png].
+ -f,--image_format       Resize images in the format [bmp|jpeg|jpeg2000|png]. The default is jpeg.
+ -p,--cover_page         Cover page index [0-9]+. The --cover_format option must also be specified. Default is 0.
  -r,--resize_pct         Resize %. The default is 100.
  -t,--dimen_threshold    Dimension threshold [0-9]+. The default is 0.</b></code></pre>
 <p>The resulting PDF will have the suffix <i>_optimize_{resize_pct}pct</i
@@ -29,21 +29,22 @@ PDF will have the name <i>ebookISBN_optimize_80pct.pdf</i>.</p>
 <ol>
 <li><p>To maintain the original size of all images within a PDF and
 use the JPEG format, invoke the following command:</p>
-<p><code><b>ROOTDIR</b>/script/pdf_optimize -f jpeg pdf_file1</code></p>
+<p><code><b>ROOTDIR</b>/script/pdf_optimize -f jpeg /mnt/umptmm/MPS/BAR/compression/9781407336138/9781407336138.pdf</code></p>
 </li>
 <li><p>To resize all images within a PDF to be 80% of their original
 size and use the JPEG format, invoke the following command:</p>
-<p><code><b>ROOTDIR</b>/script/pdf_optimize -r 80 -f jpeg pdf_file1</code></p>
+<p><code><b>ROOTDIR</b>/script/pdf_optimize -r 80 -f jpeg /mnt/umptmm/MPS/BAR/compression/9781407336138/9781407336138.pdf</code></p>
 </li>
 <li><p>To resize all images within a PDF to be 80% of their original
 size, use the JPEG format, and extract the first page as the cover
 in the PNG format, invoke the following command:</p>
-<p><code><b>ROOTDIR</b>/script/pdf_optimize -r 80 -f jpeg -c png -p 0 pdf_file1</code></p>
+<p><code><b>ROOTDIR</b>/script/pdf_optimize -r 80 -f jpeg -c png -p 0 /mnt/umptmm/MPS/BAR/compression/9781407336138/9781407336138.pdf</code></p>
 </li>
 <li><p>To resize all images within a PDF with both the width and height
 dimensions 1000 pixels or greater to be 80% of their original size
-and use the JPEG format, invoke the following command:</p>
-<p><code><b>ROOTDIR</b>/script/pdf_optimize -r 80 -f jpeg -t 1000 pdf_file1</code></p>
+and use the JPEG format, invoke the following command (NOTE: in this example,
+the nice command sets the scheduling priority to the least favorable value of 19):</p>
+<p><code>nice -19 <b>ROOTDIR</b>/script/pdf_optimize -r 80 -f jpeg -t 1000 /mnt/umptmm/MPS/BAR/compression/9781407336138/9781407336138.pdf</code></p>
 </li>
 </ol>
 </section>
