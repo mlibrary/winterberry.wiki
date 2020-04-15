@@ -1304,7 +1304,7 @@ Table 1. Acceptable Styles
 
 +----------------------------------+----------------------------------+
 | **Property**                     | **Considerations**               |
-+----------------------------------+----------------------------------+
++==================================+==================================+
 | [[background]{.underl            | -   The background property is a |
 | ine}](http://www.w3.org/TR/CSS21 |     shorthand for defining one   |
 | /colors.html#propdef-background) |     or more properties. Refer to |
